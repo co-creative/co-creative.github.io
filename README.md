@@ -1,0 +1,21 @@
+# co-creative.github.io
+
+Landing page of the co-creative open-source .NET libraries, served by GitHub Pages at https://co-creative.github.io/.
+A single static `index.html`; `.nojekyll` turns off Jekyll processing.
+
+Library sites: [graph](https://co-creative.github.io/graph/), [netcsv](https://co-creative.github.io/netcsv/),
+[yadal](https://co-creative.github.io/yadal/), [diff-match-patch](https://co-creative.github.io/diff-match-patch/) and
+[netpdf](https://co-creative.github.io/netpdf/). They moved here from jhgbrt.github.io, which now redirects (its
+`404.html` maps every old library path to the same path here). The explainers
+[MESISimulator](https://jhgbrt.github.io/MESISimulator/) and [ConcurrencyLabs](https://jhgbrt.github.io/ConcurrencyLabs/)
+stay at jhgbrt.github.io.
+
+The library sites share their theme through `CoCreative.DocSite` (co-creative/library-kit). The `:root` design tokens
+at the top of `index.html` are the same values as the theme's `site.css`: change a colour in both places. The mark is
+the co-creative mark from co-creative-ui (`wwwroot/logos/co-creative-mark.svg`).
+
+## Shared design system: external links
+
+GitHub and NuGet links use 40 × 40 px icon-only links on the right of the header or action row. Use the shared
+outlined icons, 8 px corners, the design-system border and accent hover colours, a visible keyboard focus indicator,
+and an accessible name and tooltip identifying the destination. Keep the links available at narrow widths.
