@@ -4,9 +4,10 @@ Landing page of the co-creative open-source .NET libraries, served by GitHub Pag
 A single static `index.html`; `.nojekyll` turns off Jekyll processing.
 
 Library sites: [graph](https://co-creative.github.io/graph/), [netcsv](https://co-creative.github.io/netcsv/),
-[yadal](https://co-creative.github.io/yadal/), [diff-match-patch](https://co-creative.github.io/diff-match-patch/) and
-[netpdf](https://co-creative.github.io/netpdf/). They moved here from jhgbrt.github.io, which now redirects (its
-`404.html` maps every old library path to the same path here). The explainers
+[netdata](https://co-creative.github.io/netdata/) (was yadal), [netdiff](https://co-creative.github.io/netdiff/) (was
+diff-match-patch) and [netdocs](https://co-creative.github.io/netdocs/) (was netpdf). They moved here from
+jhgbrt.github.io, which now redirects (its `404.html` maps every old library path to the same path here); this site's
+`404.html` maps the old names to the new ones. The explainers
 [MESISimulator](https://jhgbrt.github.io/MESISimulator/) and [ConcurrencyLabs](https://jhgbrt.github.io/ConcurrencyLabs/)
 stay at jhgbrt.github.io.
 
