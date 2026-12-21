@@ -8,7 +8,7 @@
 <script>
   // Renamed libraries: every path under an old name goes to the same path under the new one.
   (function () {
-    var renamed = { "netpdf": "netdocs", "yadal": "netdata", "diff-match-patch": "netdiff" };
+    var renamed = { "graph": "netgraph", "netpdf": "netdocs", "yadal": "netdata", "diff-match-patch": "netdiff" };
     var parts = location.pathname.split("/");
     if (Object.prototype.hasOwnProperty.call(renamed, parts[1])) {
       parts[1] = renamed[parts[1]];
@@ -23,6 +23,6 @@
 </head>
 <body>
 <h1>Page not found</h1>
-<p>See the libraries on <a href="https://co-creative.github.io/">co-creative.github.io</a>. netpdf is now netdocs, yadal is now netdata and diff-match-patch is now netdiff.</p>
+<p>See the libraries on <a href="https://co-creative.github.io/">co-creative.github.io</a>. graph is now netgraph, netpdf is now netdocs, yadal is now netdata and diff-match-patch is now netdiff.</p>
 </body>
 </html>
