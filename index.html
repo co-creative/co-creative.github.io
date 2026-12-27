@@ -65,7 +65,6 @@
   .card-name { font-weight: 800; font-size: 18px; letter-spacing: -0.03em; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .card-text { font-size: 15px; line-height: 1.5; color: var(--muted); flex: 1; }
   .card code { font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
-  .tag { font: 600 12px var(--mono); padding: 3px 8px; border-radius: 6px; background: var(--warn-soft); color: var(--warn); letter-spacing: 0; }
 
   /* Library rows */
   .lib { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 56px; padding: 64px 0; border-top: 1px solid var(--rule); align-items: start; }
@@ -167,7 +166,7 @@
       <li><a class="card" href="#netcsv"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b3fd9"/><rect x="8" y="9" width="16" height="14" rx="2" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M8 14h16M8 18.5h16M14 9v14" stroke="#fff" stroke-width="1.8"/></svg><span class="card-body"><span class="card-name">netcsv</span><span class="card-text">Read and write CSV, messy quoting included, into an IDataReader or your own records.</span><code>Net.Code.Csv</code></span></a></li>
       <li><a class="card" href="#netdata"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b3fd9"/><ellipse cx="16" cy="10" rx="7" ry="3" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M9 10v12c0 1.7 3.1 3 7 3s7-1.3 7-3V10M9 16c0 1.7 3.1 3 7 3s7-1.3 7-3" fill="none" stroke="#fff" stroke-width="2.2"/></svg><span class="card-body"><span class="card-name">netdata</span><span class="card-text">A light fluent API over ADO.NET: SQL in, typed results out. Not an ORM.</span><code>Net.Code.ADONet</code></span></a></li>
       <li><a class="card" href="#netdiff"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b3fd9"/><path d="M16 7v10M11 12h10M11 23h10" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><span class="card-body"><span class="card-name">netdiff</span><span class="card-text">Diff two texts, turn the result into patches and apply them to changed text.</span><code>Net.Code.DiffMatchPatch</code></span></a></li>
-      <li><a class="card" href="#netdocs"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b3fd9"/><path d="M11 7h7l5 5v13H11z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><path d="M18 7v5h5M14 17h6M14 21h6" fill="none" stroke="#fff" stroke-width="1.8"/></svg><span class="card-body"><span class="card-name">netdocs<span class="tag">preview</span></span><span class="card-text">PDFs from a Markdown template and your data, with no dependencies.</span><code>Net.Code.Pdf.Templating</code></span></a></li>
+      <li><a class="card" href="#netdocs"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b3fd9"/><path d="M11 7h7l5 5v13H11z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><path d="M18 7v5h5M14 17h6M14 21h6" fill="none" stroke="#fff" stroke-width="1.8"/></svg><span class="card-body"><span class="card-name">netdocs</span><span class="card-text">PDFs from a Markdown template and your data, with no dependencies.</span><code>Net.Code.Pdf.Templating</code></span></a></li>
     </ul>
   </nav>
 
@@ -305,7 +304,7 @@ Grace Hopper,19061209,no</pre>
     <div>
       <h2 id="netdocs"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b3fd9"/><path d="M11 7h7l5 5v13H11z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><path d="M18 7v5h5M14 17h6M14 21h6" fill="none" stroke="#fff" stroke-width="1.8"/></svg><a href="https://co-creative.github.io/netdocs/">netdocs</a></h2>
       <p>Render PDFs from a Markdown template and your data, in-process and with no dependencies: tables, fonts, images, culture-aware formatting, PDF/A output and file attachments. The <code>netpdf</code> command-line tool renders the same templates and also splits and merges PDFs.</p>
-      <div class="install"><code>dotnet add package Net.Code.Pdf.Templating --prerelease</code><button type="button" class="copy" aria-label="Copy install command">Copy</button></div>
+      <div class="install"><code>dotnet add package Net.Code.Pdf.Templating</code><button type="button" class="copy" aria-label="Copy install command">Copy</button></div>
       <div class="actions">
         <a class="docs" href="https://co-creative.github.io/netdocs/">Read the netdocs docs</a>
         <a class="icon-link" href="https://github.com/co-creative/netdocs" aria-label="Source on GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
