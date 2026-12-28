@@ -111,16 +111,6 @@
   .diff del { color: #ff9a9a; background: rgba(255,110,110,.16); text-decoration: line-through; border-radius: 3px; padding: 0 2px; }
   .diff ins { color: var(--ty); background: rgba(127,214,194,.16); text-decoration: none; border-radius: 3px; padding: 0 2px; }
 
-  /* Learn */
-  .learn { border-top: 1px solid var(--rule); padding: 64px 0 80px; }
-  .learn h2 { font-weight: 800; font-size: clamp(32px, 3.6vw, 44px); line-height: 1; letter-spacing: -0.04em; margin: 0 0 12px; }
-  .learn > p { margin: 0 0 28px; color: var(--muted); max-width: 36em; }
-  .learn ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-  .learn .card { padding: 24px; gap: 8px; }
-  .learn .card-name { font-size: 24px; }
-  .learn .card-text { font-size: 16px; }
-  .learn .more { font-weight: 700; color: var(--accent-strong); font-size: 15px; }
-
   /* Shared footer */
   footer { border-top: 1px solid var(--rule); background: var(--surface); padding: 28px 0 40px; font-size: 15px; color: var(--muted); }
   footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; }
@@ -134,7 +124,6 @@
     .intro { grid-template-columns: minmax(0, 1fr); padding-top: 40px; }
     .index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .lib { grid-template-columns: minmax(0, 1fr); gap: 32px; padding: 48px 0; }
-    .learn ul { grid-template-columns: minmax(0, 1fr); }
     .site-nav a.hide-sm { display: none; }
   }
   @media (max-width: 520px) { .index { grid-template-columns: minmax(0, 1fr); } .brand span { display: none; } }
@@ -147,7 +136,7 @@
     <a class="brand" href="./" aria-label="co-creative home"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke-width="9" stroke-linecap="square"><path stroke="#2a2426" d="M34 10H10V44H34"/><path stroke="#a94f5e" d="M54 22H30V56H54"/></g></svg><span>co-creative</span></a>
     <nav class="site-nav" aria-label="Site">
       <a href="#libraries">Libraries</a>
-      <a href="#learn">Explainers</a>
+      <a href="#agents">For agents</a>
     </nav>
     <a class="icon-link" href="https://github.com/co-creative" aria-label="co-creative on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
   </div>
@@ -342,13 +331,31 @@ cells:
     </div>
   </section>
 
-  <section class="learn" id="learn" aria-labelledby="learn-title">
-    <h2 id="learn-title">Explainers</h2>
-    <p>Two interactive sites about what happens below the code: in the cache and in the memory model.</p>
-    <ul>
-      <li><a class="card" href="https://jhgbrt.github.io/MESISimulator/"><span class="card-name">MESI, step by step</span><span class="card-text">An interactive tutorial and simulator for the MESI cache-coherence protocol. Write a small program for up to four CPUs and step through every bus transaction.</span><span class="more">Open the simulator</span></a></li>
-      <li><a class="card" href="https://jhgbrt.github.io/ConcurrencyLabs/"><span class="card-name">ConcurrencyLabs</span><span class="card-text">Five unit tests about concurrency and memory behaviour in .NET. Every test fails on purpose: find out why, then make it pass.</span><span class="more">Start the labs</span></a></li>
-    </ul>
+  <section class="lib" id="agents" aria-labelledby="agents-title">
+    <div>
+      <h2 id="agents-title">For coding agents</h2>
+      <p>Every library has a skill that teaches a coding agent to use it: the call for each task, the rules to follow, and the fix for each error. One plugin marketplace has them all.</p>
+      <p>Claude Code installs from it directly. With APM, the skill goes into your repository, for Claude Code, Codex, GitHub Copilot and OpenCode.</p>
+      <div class="actions">
+        <a class="docs" href="https://github.com/co-creative/plugins">Open the marketplace</a>
+      </div>
+    </div>
+    <div class="specimen">
+      <figure class="data" style="margin:0; border-top:0">
+        <figcaption>In Claude Code</figcaption>
+<pre>/plugin marketplace add <span class="s">co-creative/plugins</span>
+/plugin install <span class="t">netcsv</span>@co-creative</pre>
+      </figure>
+      <figure class="data" style="margin:0">
+        <figcaption>In a repository, with APM</figcaption>
+<pre>apm marketplace add <span class="s">co-creative/plugins</span>
+apm install <span class="t">netcsv</span>@co-creative --skill netcsv</pre>
+      </figure>
+      <figure class="data" style="margin:0">
+        <figcaption>The skills</figcaption>
+<pre><span class="t">netgraph  netcsv  netdata  netdiff  netdocs</span></pre>
+      </figure>
+    </div>
   </section>
 
 </main>

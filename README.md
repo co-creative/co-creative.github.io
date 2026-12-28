@@ -7,9 +7,10 @@ Library sites: [netgraph](https://co-creative.github.io/netgraph/) (was graph), 
 [netdata](https://co-creative.github.io/netdata/) (was yadal), [netdiff](https://co-creative.github.io/netdiff/) (was
 diff-match-patch) and [netdocs](https://co-creative.github.io/netdocs/) (was netpdf). They moved here from
 jhgbrt.github.io, which now redirects (its `404.html` maps every old library path to the same path here); this site's
-`404.html` maps the old names to the new ones. The explainers
-[MESISimulator](https://jhgbrt.github.io/MESISimulator/) and [ConcurrencyLabs](https://jhgbrt.github.io/ConcurrencyLabs/)
-stay at jhgbrt.github.io.
+`404.html` maps the old names to the new ones.
+
+The section "For coding agents" points to the plugin marketplace, [co-creative/plugins](https://github.com/co-creative/plugins).
+A new library gets a card, a section, a link in the footer and its name in the list of skills.
 
 The library sites share their theme through `CoCreative.DocSite` (co-creative/library-kit). The `:root` design tokens
 at the top of `index.html` are the same values as the theme's `site.css`: change a colour in both places. The mark is
