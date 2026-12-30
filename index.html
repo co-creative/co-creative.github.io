@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>co-creative: small open-source .NET libraries</title>
-<meta name="description" content="Five small open-source .NET libraries: Net.Code.Graph for graphs, Net.Code.Csv for CSV files, Net.Code.ADONet (netdata) for database access, Net.Code.DiffMatchPatch for text diffs and netpdf for PDFs.">
+<meta name="description" content="Small open-source .NET libraries that each do one job: graphs, CSV files, database access, text diffs, PDF documents and QR codes.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke-width='9' stroke-linecap='square'><path stroke='%232a2426' d='M34 10H10V44H34'/><path stroke='%23a94f5e' d='M54 22H30V56H54'/></g></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -156,6 +156,7 @@
       <li><a class="card" href="#netdata"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b3fd9"/><ellipse cx="16" cy="10" rx="7" ry="3" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M9 10v12c0 1.7 3.1 3 7 3s7-1.3 7-3V10M9 16c0 1.7 3.1 3 7 3s7-1.3 7-3" fill="none" stroke="#fff" stroke-width="2.2"/></svg><span class="card-body"><span class="card-name">netdata</span><span class="card-text">A light fluent API over ADO.NET: SQL in, typed results out. Not an ORM.</span><code>Net.Code.ADONet</code></span></a></li>
       <li><a class="card" href="#netdiff"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b3fd9"/><path d="M16 7v10M11 12h10M11 23h10" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><span class="card-body"><span class="card-name">netdiff</span><span class="card-text">Diff two texts, turn the result into patches and apply them to changed text.</span><code>Net.Code.DiffMatchPatch</code></span></a></li>
       <li><a class="card" href="#netdocs"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b3fd9"/><path d="M11 7h7l5 5v13H11z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><path d="M18 7v5h5M14 17h6M14 21h6" fill="none" stroke="#fff" stroke-width="1.8"/></svg><span class="card-body"><span class="card-name">netdocs</span><span class="card-text">PDFs from a Markdown template and your data, with no dependencies.</span><code>Net.Code.Pdf.Templating</code></span></a></li>
+      <!-- kit:cards -->
     </ul>
   </nav>
 
@@ -330,6 +331,7 @@ cells:
       </figure>
     </div>
   </section>
+  <!-- kit:sections -->
 
   <section class="lib" id="agents" aria-labelledby="agents-title">
     <div>
@@ -353,7 +355,7 @@ apm install <span class="t">netcsv</span>@co-creative --skill netcsv</pre>
       </figure>
       <figure class="data" style="margin:0">
         <figcaption>The skills</figcaption>
-<pre><span class="t">netgraph  netcsv  netdata  netdiff  netdocs</span></pre>
+<pre><span class="t">netgraph  netcsv  netdata  netdiff  netdocs<!-- kit:skills --></span></pre>
       </figure>
     </div>
   </section>
@@ -363,7 +365,7 @@ apm install <span class="t">netcsv</span>@co-creative --skill netcsv</pre>
 <footer>
   <div class="wrap">
     <strong style="color: var(--ink); font-weight: 800">co-creative</strong>
-    <nav aria-label="All libraries"><a href="https://co-creative.github.io/netgraph/">netgraph</a><a href="https://co-creative.github.io/netcsv/">netcsv</a><a href="https://co-creative.github.io/netdata/">netdata</a><a href="https://co-creative.github.io/netdiff/">netdiff</a><a href="https://co-creative.github.io/netdocs/">netdocs</a></nav>
+    <nav aria-label="All libraries"><a href="https://co-creative.github.io/netgraph/">netgraph</a><a href="https://co-creative.github.io/netcsv/">netcsv</a><a href="https://co-creative.github.io/netdata/">netdata</a><a href="https://co-creative.github.io/netdiff/">netdiff</a><a href="https://co-creative.github.io/netdocs/">netdocs</a><!-- kit:footer --></nav>
     <span class="push"><a href="https://github.com/co-creative">github.com/co-creative</a></span>
   </div>
 </footer>

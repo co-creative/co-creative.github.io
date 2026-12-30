@@ -10,7 +10,8 @@ jhgbrt.github.io, which now redirects (its `404.html` maps every old library pat
 `404.html` maps the old names to the new ones.
 
 The section "For coding agents" points to the plugin marketplace, [co-creative/plugins](https://github.com/co-creative/plugins).
-A new library gets a card, a section, a link in the footer and its name in the list of skills.
+`kit announce` (co-creative/library-kit) gives a new library a card, a section, a link in the footer and its name in the list of
+skills, each before a `<!-- kit:... -->` marker in `index.html`: keep those. It never changes them afterwards, so improve them by hand.
 
 The library sites share their theme through `CoCreative.DocSite` (co-creative/library-kit). The `:root` design tokens
 at the top of `index.html` are the same values as the theme's `site.css`: change a colour in both places. The mark is
