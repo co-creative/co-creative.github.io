@@ -13,7 +13,7 @@ Code that exists more than once in our own repositories. The library replaces th
 | Idea | What it does | What it replaces | Alternatives seen on NuGet |
 |---|---|---|---|
 | **netid** (Net.Code.Identifiers) | Types for numbers with a published format: IBAN, BIC, enterprise number, GTIN and more. Always valid, and says why a text is not. See [below](#identifiers-barcodes-and-payments) | The number types in netqr, kbo, the `validator` app and private apps | Hubertech.Belgium, Finova |
-| **netmcp** | Safe file access for MCP servers: one or more root folders with links followed and checked, read-only unless writing is allowed, size limits, and refusals that tell the agent what to do instead. With a test kit that tries the known ways out | The separate code for this in the tools of netcsv, netdiff, netgraph and netdocs | Owasp.Untrust.BoxedPath: one root, no read-only mode or size limit. McpProbe and others for testing |
+| **netsafepaths** (Net.Code.SafePaths) | Safe file access for MCP servers, and for uploads and other paths from outside: one or more root folders with links followed and checked, read-only unless writing is allowed, size limits, and refusals that tell the agent what to do instead. With a test kit that tries the known ways out | The separate code for this in the tools of netcsv, netdiff, netgraph and netdocs | Owasp.Untrust.BoxedPath: one root, no read-only mode or size limit. McpProbe and others for testing |
 | **netubl** | Read, write and check Peppol UBL invoices and credit notes, with errors that explain the fix | The reader in `apps`, a writer and a validator in a private app | International.EInvoicing, EInvoice.Countries.Belgium |
 | **netschedule** | Belgian holidays, replacement days and working days. Also cron and calendar recurrence rules: explain them in words, list the next dates | The holiday and working day code in two private apps (the recurrence rules are new) | DateTimeExtensions (holidays), Ical.Net (recurrence) |
 | **netsnap** | Approve the output of a test once, then review each change as a readable diff | The approved pages of netdocs, in a general form, with netdiff for the diff | Not checked |
@@ -83,7 +83,7 @@ Left before 1.0: scan the newer barcodes with a scanner that knows them, printed
 
 Done: **netid**, Net.Code.Barcodes and Net.Code.EpcQr.
 
-1. **netmcp**: small, and the code exists four times. It is security code, so one fix should reach every tool. It needs a clear
+1. **netsafepaths**: small, and the code exists four times. It is security code, so one fix should reach every tool. It needs a clear
    statement of what it doesn't protect against, such as a link swapped between the check and the read, and a way to report
    vulnerabilities.
 2. **Find and mask** in Net.Code.Identifiers: small, and the rules for two of the three kinds of number are there.
