@@ -1,7 +1,10 @@
 # co-creative.github.io
 
 Landing page of the co-creative open-source .NET libraries, served by GitHub Pages at https://co-creative.github.io/.
-A single static `index.html`; `.nojekyll` turns off Jekyll processing.
+A single static `index.html`. Jekyll only copies the files; `_config.yml` keeps this file and the backlog off the site, so
+don't add `.nojekyll` again: it would publish them.
+
+[BACKLOG.md](BACKLOG.md) has the ideas for new libraries.
 
 Library sites: [netgraph](https://co-creative.github.io/netgraph/) (was graph), [netcsv](https://co-creative.github.io/netcsv/),
 [netdata](https://co-creative.github.io/netdata/) (was yadal), [netdiff](https://co-creative.github.io/netdiff/) (was

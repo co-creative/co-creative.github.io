@@ -1,0 +1,4 @@
+# GitHub Pages serves everything on the main branch, except what is excluded here.
+exclude:
+  - BACKLOG.md
+  - README.md
