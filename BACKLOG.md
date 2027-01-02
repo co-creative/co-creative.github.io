@@ -24,8 +24,6 @@ Code that exists more than once in our own repositories. The library replaces th
 | Idea | What it does | Works with |
 |---|---|---|
 | **netquery** | Turn `amount>100 AND name:bakker` into a .NET filter or a parameterised SQL `WHERE`, with errors that point at the mistake | netdata, netcsv, netfin |
-| **netchart** | Turn rows into an SVG chart, the same output every time. Start with bar, line, area and pie | netcsv, netdata, netdocs |
-| **netredact** | Find and mask IBANs, national register numbers and card numbers before text goes to a log or an AI model | netid, netcsv |
 | **netmail** | Open `.eml` and `.msg` files: the text, the tables and the attachments | netdocs, netubl, the `payqr` app |
 | **netmark** | Turn messy HTML, such as mails and web pages, into compact Markdown | netmail, netdocs |
 | **netdeps** | Show which repositories and projects depend on which packages, and what an upgrade affects | netgraph |
@@ -80,14 +78,18 @@ Left before 1.0: scan the newer barcodes with a scanner that knows them, printed
 
 ## Suggested order
 
-1. **netid**, then Net.Code.Barcodes and Net.Code.EpcQr: most of the code exists, and netubl and netredact can build on netid.
-2. **netmcp**: small, and the code exists four times. It is security code, so one fix should reach every tool. It needs a clear
+Done: **netid**, Net.Code.Barcodes and Net.Code.EpcQr.
+
+1. **netmcp**: small, and the code exists four times. It is security code, so one fix should reach every tool. It needs a clear
    statement of what it doesn't protect against, such as a link swapped between the check and the read, and a way to report
    vulnerabilities.
+2. **Find and mask** in Net.Code.Identifiers: small, and the rules for two of the three kinds of number are there.
 3. **netquery**: small, and one way to filter for netcsv, netdata and netfin.
 4. **netubl**: the most useful for business, if it offers more than the alternatives: it runs in the browser, and goes together
    with netdocs (the PDF with the UBL inside) and Net.Code.EpcQr (the payment code).
 
+**netagent** waits for a second app that uses it, and for a security review: it opens a door from a web page to this computer.
+**netchart** waits for a report that needs it.
 Hold **netxlsx** until something needs more than ExcelDataReader gives.
 
 ## Source
