@@ -75,7 +75,7 @@ repository and version, so it can be stable long before every barcode is done: n
 1. Net.Code.Identifiers in a new repository, netid
 2. Net.Code.Barcodes in a new repository, with the QR encoder of netqr and the styling
 3. netqr becomes netepc: Net.Code.EpcQr on top of both, without the encoder and the number types
-4. The apps and kbo use the new packages; unlist Net.Code.Qr and Net.Code.Qr.Tool, and point the old site to the new ones
+4. The apps and kbo use the new packages; unlist Net.Code.Qr and Net.Code.Qr.Tool. The old site address needs no redirect
 5. The other barcodes, one at a time
 
 ## Suggested order
