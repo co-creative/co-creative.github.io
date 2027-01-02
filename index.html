@@ -156,7 +156,7 @@
       <li><a class="card" href="#netdata"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b3fd9"/><ellipse cx="16" cy="10" rx="7" ry="3" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M9 10v12c0 1.7 3.1 3 7 3s7-1.3 7-3V10M9 16c0 1.7 3.1 3 7 3s7-1.3 7-3" fill="none" stroke="#fff" stroke-width="2.2"/></svg><span class="card-body"><span class="card-name">netdata</span><span class="card-text">A light fluent API over ADO.NET: SQL in, typed results out. Not an ORM.</span><code>Net.Code.ADONet</code></span></a></li>
       <li><a class="card" href="#netdiff"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b3fd9"/><path d="M16 7v10M11 12h10M11 23h10" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><span class="card-body"><span class="card-name">netdiff</span><span class="card-text">Diff two texts, turn the result into patches and apply them to changed text.</span><code>Net.Code.DiffMatchPatch</code></span></a></li>
       <li><a class="card" href="#netdocs"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b3fd9"/><path d="M11 7h7l5 5v13H11z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><path d="M18 7v5h5M14 17h6M14 21h6" fill="none" stroke="#fff" stroke-width="1.8"/></svg><span class="card-body"><span class="card-name">netdocs</span><span class="card-text">PDFs from a Markdown template and your data, with no dependencies.</span><code>Net.Code.Pdf.Templating</code></span></a></li>
-      <li><a class="card" href="#netqr"><svg class="glyph" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='#5b3fd9'/><path d='M8.1 8.1h5.8v5.8H8.1zM18.1 8.1h5.8v5.8h-5.8zM8.1 18.1h5.8v5.8H8.1z' fill='none' stroke='white' stroke-width='2.2'/><path d='M17 17h3v3h-3zM22 17h3v3h-3zM17 22h3v3h-3zM22 22h3v3h-3z' fill='white'/></svg><span class="card-body"><span class="card-name">netqr</span><span class="card-text">QR codes and SEPA payment codes, as SVG or PNG, with no dependencies.</span><code>Net.Code.Qr</code></span></a></li>
+      <li><a class="card" href="#netepc"><svg class="glyph" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='#5b3fd9'/><path d='M8.1 8.1h5.8v5.8H8.1zM18.1 8.1h5.8v5.8h-5.8zM8.1 18.1h5.8v5.8H8.1z' fill='none' stroke='white' stroke-width='2.2'/><path d='M17 17h3v3h-3zM22 17h3v3h-3zM17 22h3v3h-3zM22 22h3v3h-3z' fill='white'/></svg><span class="card-body"><span class="card-name">netepc</span><span class="card-text">SEPA payments as a QR code that a banking app scans.</span><code>Net.Code.EpcQr</code></span></a></li>
       <li><a class="card" href="#netid"><svg class="glyph" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='#5b3fd9'/><circle cx='16' cy='16' r='6' fill='none' stroke='white' stroke-width='2.6'/></svg><span class="card-body"><span class="card-name">netid</span><span class="card-text">Types for identifiers that are always valid: IBAN, BIC, ISBN, GS1 and Belgian numbers, without dependencies.</span><code>Net.Code.Identifiers</code></span></a></li>
       <li><a class="card" href="#netbarcodes"><svg class="glyph" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='#5b3fd9'/><circle cx='16' cy='16' r='6' fill='none' stroke='white' stroke-width='2.6'/></svg><span class="card-body"><span class="card-name">netbarcodes</span><span class="card-text">QR codes, Data Matrix and Code 128 as SVG and PNG, with colours and a logo, without dependencies.</span><code>Net.Code.Barcodes</code></span></a></li>
       <!-- kit:cards -->
@@ -334,15 +334,15 @@ cells:
       </figure>
     </div>
   </section>
-  <section class="lib" aria-labelledby="netqr">
+  <section class="lib" aria-labelledby="netepc">
     <div>
-      <h2 id="netqr"><svg class="glyph" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='#5b3fd9'/><path d='M8.1 8.1h5.8v5.8H8.1zM18.1 8.1h5.8v5.8h-5.8zM8.1 18.1h5.8v5.8H8.1z' fill='none' stroke='white' stroke-width='2.2'/><path d='M17 17h3v3h-3zM22 17h3v3h-3zM17 22h3v3h-3zM22 22h3v3h-3z' fill='white'/></svg><a href="https://co-creative.github.io/netqr/">netqr</a></h2>
-      <p>Make a QR code of any text, or of a SEPA payment that a banking app fills in by itself. An IBAN, a BIC or a structured reference is checked before it becomes a code. SVG and PNG, with no dependencies, plus a <code>netqr</code> command and a playground in the browser.</p>
-      <div class="install"><code>dotnet add package Net.Code.Qr --prerelease</code><button type="button" class="copy" aria-label="Copy install command">Copy</button></div>
+      <h2 id="netepc"><svg class="glyph" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='#5b3fd9'/><path d='M8.1 8.1h5.8v5.8H8.1zM18.1 8.1h5.8v5.8h-5.8zM8.1 18.1h5.8v5.8H8.1z' fill='none' stroke='white' stroke-width='2.2'/><path d='M17 17h3v3h-3zM22 17h3v3h-3zM17 22h3v3h-3zM22 22h3v3h-3z' fill='white'/></svg><a href="https://co-creative.github.io/netepc/">netepc</a></h2>
+      <p>Make the QR code of a SEPA payment, and a banking app fills in the whole transfer by itself. An IBAN, a BIC or a structured reference is checked before it becomes a code. SVG and PNG, plus a <code>netepc</code> command and a playground in the browser.</p>
+      <div class="install"><code>dotnet add package Net.Code.EpcQr --prerelease</code><button type="button" class="copy" aria-label="Copy install command">Copy</button></div>
       <div class="actions">
-        <a class="docs" href="https://co-creative.github.io/netqr/">Read the netqr docs</a>
-        <a class="icon-link" href="https://github.com/co-creative/netqr" aria-label="Source on GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
-        <a class="icon-link" href="https://www.nuget.org/packages/Net.Code.Qr" aria-label="Net.Code.Qr on NuGet" title="NuGet"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="17" r="2"/><circle cx="15" cy="9" r="3"/><path d="M4 13V5h8M11 20h8V12"/></svg></a>
+        <a class="docs" href="https://co-creative.github.io/netepc/">Read the netepc docs</a>
+        <a class="icon-link" href="https://github.com/co-creative/netepc" aria-label="Source on GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+        <a class="icon-link" href="https://www.nuget.org/packages/Net.Code.EpcQr" aria-label="Net.Code.EpcQr on NuGet" title="NuGet"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="17" r="2"/><circle cx="15" cy="9" r="3"/><path d="M4 13V5h8M11 20h8V12"/></svg></a>
       </div>
     </div>
     <div class="specimen">
@@ -430,7 +430,7 @@ apm install <span class="t">netcsv</span>@co-creative --skill netcsv</pre>
       </figure>
       <figure class="data" style="margin:0">
         <figcaption>The skills</figcaption>
-<pre><span class="t">netgraph  netcsv  netdata  netdiff  netdocs  netqr  netid  netbarcodes<!-- kit:skills --></span></pre>
+<pre><span class="t">netgraph  netcsv  netdata  netdiff  netdocs  netepc  netid  netbarcodes<!-- kit:skills --></span></pre>
       </figure>
     </div>
   </section>
@@ -440,7 +440,7 @@ apm install <span class="t">netcsv</span>@co-creative --skill netcsv</pre>
 <footer>
   <div class="wrap">
     <strong style="color: var(--ink); font-weight: 800">co-creative</strong>
-    <nav aria-label="All libraries"><a href="https://co-creative.github.io/netgraph/">netgraph</a><a href="https://co-creative.github.io/netcsv/">netcsv</a><a href="https://co-creative.github.io/netdata/">netdata</a><a href="https://co-creative.github.io/netdiff/">netdiff</a><a href="https://co-creative.github.io/netdocs/">netdocs</a><a href="https://co-creative.github.io/netqr/">netqr</a><a href="https://co-creative.github.io/netid/">netid</a><a href="https://co-creative.github.io/netbarcodes/">netbarcodes</a><!-- kit:footer --></nav>
+    <nav aria-label="All libraries"><a href="https://co-creative.github.io/netgraph/">netgraph</a><a href="https://co-creative.github.io/netcsv/">netcsv</a><a href="https://co-creative.github.io/netdata/">netdata</a><a href="https://co-creative.github.io/netdiff/">netdiff</a><a href="https://co-creative.github.io/netdocs/">netdocs</a><a href="https://co-creative.github.io/netepc/">netepc</a><a href="https://co-creative.github.io/netid/">netid</a><a href="https://co-creative.github.io/netbarcodes/">netbarcodes</a><!-- kit:footer --></nav>
     <span class="push"><a href="https://github.com/co-creative">github.com/co-creative</a></span>
   </div>
 </footer>
