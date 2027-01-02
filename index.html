@@ -158,6 +158,7 @@
       <li><a class="card" href="#netdocs"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#5b3fd9"/><path d="M11 7h7l5 5v13H11z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><path d="M18 7v5h5M14 17h6M14 21h6" fill="none" stroke="#fff" stroke-width="1.8"/></svg><span class="card-body"><span class="card-name">netdocs</span><span class="card-text">PDFs from a Markdown template and your data, with no dependencies.</span><code>Net.Code.Pdf.Templating</code></span></a></li>
       <li><a class="card" href="#netqr"><svg class="glyph" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='#5b3fd9'/><path d='M8.1 8.1h5.8v5.8H8.1zM18.1 8.1h5.8v5.8h-5.8zM8.1 18.1h5.8v5.8H8.1z' fill='none' stroke='white' stroke-width='2.2'/><path d='M17 17h3v3h-3zM22 17h3v3h-3zM17 22h3v3h-3zM22 22h3v3h-3z' fill='white'/></svg><span class="card-body"><span class="card-name">netqr</span><span class="card-text">QR codes and SEPA payment codes, as SVG or PNG, with no dependencies.</span><code>Net.Code.Qr</code></span></a></li>
       <li><a class="card" href="#netid"><svg class="glyph" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='#5b3fd9'/><circle cx='16' cy='16' r='6' fill='none' stroke='white' stroke-width='2.6'/></svg><span class="card-body"><span class="card-name">netid</span><span class="card-text">Types for identifiers that are always valid: IBAN, BIC, ISBN, GS1 and Belgian numbers, without dependencies.</span><code>Net.Code.Identifiers</code></span></a></li>
+      <li><a class="card" href="#netbarcodes"><svg class="glyph" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='#5b3fd9'/><circle cx='16' cy='16' r='6' fill='none' stroke='white' stroke-width='2.6'/></svg><span class="card-body"><span class="card-name">netbarcodes</span><span class="card-text">QR codes, Data Matrix and Code 128 as SVG and PNG, with colours and a logo, without dependencies.</span><code>Net.Code.Barcodes</code></span></a></li>
       <!-- kit:cards -->
     </ul>
   </nav>
@@ -386,6 +387,25 @@ if (!EnterpriseNumber.TryParse(&quot;0202.239.952&quot;, out var number, out var
 // The check digits are 52, but the rest of the number needs 51.</pre>
     </div>
   </section>
+  <section class="lib" aria-labelledby="netbarcodes">
+    <div>
+      <h2 id="netbarcodes"><svg class="glyph" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='#5b3fd9'/><circle cx='16' cy='16' r='6' fill='none' stroke='white' stroke-width='2.6'/></svg><a href="https://co-creative.github.io/netbarcodes/">netbarcodes</a></h2>
+      <p>QR codes, Data Matrix and Code 128 as SVG and PNG, with colours and a logo, without dependencies.</p>
+      <div class="install"><code>dotnet add package Net.Code.Barcodes --prerelease</code><button type="button" class="copy" aria-label="Copy install command">Copy</button></div>
+      <div class="actions">
+        <a class="docs" href="https://co-creative.github.io/netbarcodes/">Read the netbarcodes docs</a>
+        <a class="icon-link" href="https://github.com/co-creative/netbarcodes" aria-label="Source on GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+        <a class="icon-link" href="https://www.nuget.org/packages/Net.Code.Barcodes" aria-label="Net.Code.Barcodes on NuGet" title="NuGet"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="17" r="2"/><circle cx="15" cy="9" r="3"/><path d="M4 13V5h8M11 20h8V12"/></svg></a>
+      </div>
+    </div>
+    <div class="specimen">
+<pre>using Net.Code.Barcodes;
+
+var code = QrCode.Encode(&quot;https://co-creative.be&quot;);
+File.WriteAllText(&quot;link.svg&quot;, code.ToSvg());
+File.WriteAllBytes(&quot;link.png&quot;, code.ToPng());</pre>
+    </div>
+  </section>
   <!-- kit:sections -->
 
   <section class="lib" id="agents" aria-labelledby="agents-title">
@@ -410,7 +430,7 @@ apm install <span class="t">netcsv</span>@co-creative --skill netcsv</pre>
       </figure>
       <figure class="data" style="margin:0">
         <figcaption>The skills</figcaption>
-<pre><span class="t">netgraph  netcsv  netdata  netdiff  netdocs  netqr  netid<!-- kit:skills --></span></pre>
+<pre><span class="t">netgraph  netcsv  netdata  netdiff  netdocs  netqr  netid  netbarcodes<!-- kit:skills --></span></pre>
       </figure>
     </div>
   </section>
@@ -420,7 +440,7 @@ apm install <span class="t">netcsv</span>@co-creative --skill netcsv</pre>
 <footer>
   <div class="wrap">
     <strong style="color: var(--ink); font-weight: 800">co-creative</strong>
-    <nav aria-label="All libraries"><a href="https://co-creative.github.io/netgraph/">netgraph</a><a href="https://co-creative.github.io/netcsv/">netcsv</a><a href="https://co-creative.github.io/netdata/">netdata</a><a href="https://co-creative.github.io/netdiff/">netdiff</a><a href="https://co-creative.github.io/netdocs/">netdocs</a><a href="https://co-creative.github.io/netqr/">netqr</a><a href="https://co-creative.github.io/netid/">netid</a><!-- kit:footer --></nav>
+    <nav aria-label="All libraries"><a href="https://co-creative.github.io/netgraph/">netgraph</a><a href="https://co-creative.github.io/netcsv/">netcsv</a><a href="https://co-creative.github.io/netdata/">netdata</a><a href="https://co-creative.github.io/netdiff/">netdiff</a><a href="https://co-creative.github.io/netdocs/">netdocs</a><a href="https://co-creative.github.io/netqr/">netqr</a><a href="https://co-creative.github.io/netid/">netid</a><a href="https://co-creative.github.io/netbarcodes/">netbarcodes</a><!-- kit:footer --></nav>
     <span class="push"><a href="https://github.com/co-creative">github.com/co-creative</a></span>
   </div>
 </footer>
