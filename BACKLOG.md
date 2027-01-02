@@ -13,17 +13,20 @@ Code that exists more than once in our own repositories. The library replaces th
 | Idea | What it does | What it replaces | Alternatives seen on NuGet |
 |---|---|---|---|
 | **netid** (Net.Code.Identifiers) | Types for numbers with a published format: IBAN, BIC, enterprise number, GTIN and more. Always valid, and says why a text is not. See [below](#identifiers-barcodes-and-payments) | The number types in netqr, kbo, the `validator` app and private apps | Hubertech.Belgium, Finova |
-| **netmcp** | Safe file access for MCP servers: one or more root folders with links followed and checked, read-only unless writing is allowed, size limits, and refusals that tell the agent what to do instead. With a test kit that tries the known ways out | The separate code for this in the tools of netcsv, netdiff, netgraph and netdocs | Not checked for file access; McpProbe and others for testing |
+| **netmcp** | Safe file access for MCP servers: one or more root folders with links followed and checked, read-only unless writing is allowed, size limits, and refusals that tell the agent what to do instead. With a test kit that tries the known ways out | The separate code for this in the tools of netcsv, netdiff, netgraph and netdocs | Owasp.Untrust.BoxedPath: one root, no read-only mode or size limit. McpProbe and others for testing |
 | **netubl** | Read, write and check Peppol UBL invoices and credit notes, with errors that explain the fix | The reader in `apps`, a writer and a validator in a private app | International.EInvoicing, EInvoice.Countries.Belgium |
 | **netschedule** | Belgian holidays, replacement days and working days. Also cron and calendar recurrence rules: explain them in words, list the next dates | The holiday and working day code in two private apps (the recurrence rules are new) | DateTimeExtensions (holidays), Ical.Net (recurrence) |
 | **netsnap** | Approve the output of a test once, then review each change as a readable diff | The approved pages of netdocs, in a general form, with netdiff for the diff | Not checked |
 | **netxlsx** | Read Excel sheets into an `IDataReader` or records, as netcsv does | The reader in netfin, and ExcelDataReader in two private apps | ExcelDataReader, very widely used |
+| **netagent** (AgentBridge, name not decided) | Lets a page in the browser work with a coding agent on the same computer: connect once with a code, send messages both ways, wake an agent that waits, or start one (Claude Code, Codex, Copilot, OpenCode). A small server on the computer, and a client for Blazor | The generic connection code of a private app, kept apart from that app | Packages for the agent's side: LibAcp and AcpKit (the agent protocol), ClaudeCodeSdk and others. None seen that connects a web page |
 
 ## New
 
 | Idea | What it does | Works with |
 |---|---|---|
 | **netquery** | Turn `amount>100 AND name:bakker` into a .NET filter or a parameterised SQL `WHERE`, with errors that point at the mistake | netdata, netcsv, netfin |
+| **Find and mask** in Net.Code.Identifiers, instead of a library of its own (netredact) | Find the IBANs, national register numbers and card numbers in a text, with their type and place, and mask them before the text goes to a log or an AI model. Card numbers need a new type. It finds numbers, not names or addresses, so it never claims to make a text anonymous | netcsv, netmail |
+| **netchart** | Turn rows into an SVG chart, the same output every time: columns, bars, lines. Only for PDF files and the command line; an app in the browser uses a well-known chart library | netcsv, netdata, netdocs |
 | **netmail** | Open `.eml` and `.msg` files: the text, the tables and the attachments | netdocs, netubl, the `payqr` app |
 | **netmark** | Turn messy HTML, such as mails and web pages, into compact Markdown | netmail, netdocs |
 | **netdeps** | Show which repositories and projects depend on which packages, and what an upgrade affects | netgraph |
