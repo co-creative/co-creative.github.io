@@ -74,7 +74,7 @@ repository and version, so it can be stable long before every barcode is done: n
 
 Done on 2 January 2027: netid, netbarcodes (QR, Code 128 and Data Matrix) and netepc are released, and the apps and kbo use them.
 
-All barcodes of the list above are on the default branch of netbarcodes, tested against a second library, and not released yet. QR, Data Matrix, Code 128, EAN and UPC were also scanned in the playground.
+All barcodes of the list above are on the default branch of netbarcodes, tested against a second library, and released in 0.1.0-preview.3. QR, Data Matrix, Code 128, EAN and UPC were also scanned in the playground.
 
 Left before 1.0: scan the newer barcodes with a scanner that knows them, printed samples of all, and a payment code with a banking app.
 
